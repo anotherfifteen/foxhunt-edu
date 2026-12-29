@@ -6,4 +6,4 @@ quick project I put together for people interested in RF that want to get into h
 
 ## graverobber
 
-Seeing signals in AR with an iPhone and the same ESP32-S3 board: [graverobber](graverobber/README.md).
+Seeing signals in AR with an iPhone and the same ESP32-S3 board: [graverobber](graverobber/README.md). The write-up is in [graverobber App Report.pdf](graverobber%20App%20Report.pdf).
